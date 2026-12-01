@@ -47,19 +47,19 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: behavioral technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 29250675427
-  numberOfFiles: 4537
-  numberOfSubjects: 167
+  numberOfBytes: 24694598946
+  numberOfFiles: 4065
+  numberOfSubjects: 168
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - OptogeneticSeries
   - ProcessingModule
-  - BehavioralEpochs
+  - OptogeneticSeries
   - OptogeneticStimulusSite
+  - BehavioralEpochs
 citation: Seiler, Jillian L.; Cosme, Caitlin V.; Sherathiya, Venus N.; Schaid, Michael
   D.; Bianco, Joseph M.; Bridgemohan, Abigael S.; Lerner, Talia N. (2026) Dopamine
   signaling in the dorsomedial striatum promotes compulsive behavior (Version draft)
